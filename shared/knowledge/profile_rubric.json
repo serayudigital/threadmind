@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Eleven items for a Threads profile audit. Score each honestly; a generous score helps nobody. The weighting is deliberate: bio clarity, the pinned post, and the replies tab are worth more than decoration, because they are what a stranger arriving from one post reads before deciding to follow.",
+  "items": [
+    {
+      "id": "name_and_handle",
+      "points": 10,
+      "full_marks": "Name and handle say who or what this is, in words a reader can repeat.",
+      "common_fail": "A name that needs explaining, or handle and name that disagree."
+    },
+    {
+      "id": "bio_promise",
+      "points": 12,
+      "full_marks": "The bio states who it is for, what it posts, and one proof, in plain words.",
+      "common_fail": "Keyword soup, a slogan, or blank."
+    },
+    {
+      "id": "pinned_post",
+      "points": 12,
+      "full_marks": "A pinned post answers 'what is this profile' and where to start, in under a minute of reading.",
+      "common_fail": "Nothing pinned, or a pinned post that is an old announcement."
+    },
+    {
+      "id": "first_lines",
+      "points": 12,
+      "full_marks": "Recent first lines are claims, questions, or scenes a stranger can answer.",
+      "common_fail": "Greetings, announcements, and captions copied from Instagram."
+    },
+    {
+      "id": "replies_tab",
+      "points": 12,
+      "full_marks": "Recent replies add something: the missing piece, a number, a kind disagreement.",
+      "common_fail": "Replies that are only thanks, emojis, or pitches."
+    },
+    {
+      "id": "topic_tags",
+      "points": 8,
+      "full_marks": "One relevant topic tag per post, in the reader's words, consistent with the pillars.",
+      "common_fail": "No tag, a different tag every post, or a hashtag wall."
+    },
+    {
+      "id": "series_path",
+      "points": 8,
+      "full_marks": "A named series or thread chain a stranger can binge in order.",
+      "common_fail": "Loose posts with part numbers and no path between them."
+    },
+    {
+      "id": "visual_consistency",
+      "points": 6,
+      "full_marks": "Photos, carousels and video read as one profile at small size, words on image few and legible.",
+      "common_fail": "Twelve visuals that look like twelve accounts."
+    },
+    {
+      "id": "link_path",
+      "points": 8,
+      "full_marks": "One profile link, named in the bio for what it actually is, matching the current offer.",
+      "common_fail": "A link tree of everything, or a link nobody would click from the bio text."
+    },
+    {
+      "id": "conversation_hygiene",
+      "points": 6,
+      "full_marks": "Questions get answered, disagreement stays kind, spam and bait are not fed.",
+      "common_fail": "Unanswered questions under own posts, arguments in the replies tab."
+    },
+    {
+      "id": "cadence_honesty",
+      "points": 6,
+      "full_marks": "Posting rhythm matches the promise in the bio; quiet weeks are not disguised as series.",
+      "common_fail": "A daily promise and a monthly profile."
+    }
+  ]
+}

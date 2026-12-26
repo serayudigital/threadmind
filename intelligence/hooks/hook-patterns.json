@@ -1,0 +1,110 @@
+{
+  "$comment": "Hook patterns by surface and by the kind of curiosity they open. A decision aid, not a formula book. Use it to work out WHICH kind of hook the post needs, then write it in the user's own words. tools/hookscore.py measures the result; this file says what to reach for.",
+  "version": "1.0.0",
+  "principle": "On Threads the first line is the whole audition: it must be a claim, a question, or a scene a stranger can answer. The second line either deepens it or the reader is back in the feed.",
+  "by_surface": {
+    "visual_text": {
+      "window": "three words or fewer",
+      "note": "For photo, carousel and video posts: shows what the line cannot say, never a copy of it.",
+      "reach_for": [
+        "result",
+        "before-and-after",
+        "warning"
+      ]
+    },
+    "opening_line": {
+      "window": "the first sentence spoken",
+      "note": "The second line confirms the first and adds the concrete detail. No greeting, no announcement.",
+      "reach_for": [
+        "confession",
+        "demonstration",
+        "stakes"
+      ]
+    },
+    "first_line": {
+      "window": "one line a stranger can answer without context",
+      "note": "Specific beats clever. The search words and the conversation starter share the same line.",
+      "reach_for": [
+        "cost",
+        "contradiction",
+        "number",
+        "question"
+      ]
+    },
+    "voice_opening": {
+      "window": "first sentence, spoken like a person",
+      "note": "A voice post is decided before the second sentence. Start mid-thought, not with an intro.",
+      "reach_for": [
+        "negative-command",
+        "number",
+        "gap"
+      ]
+    },
+    "reply_opening": {
+      "window": "the first words of your reply",
+      "note": "A reply is read in somebody else's conversation. Add the missing piece first, credit second, pitch never.",
+      "reach_for": [
+        "promise",
+        "question",
+        "demonstration"
+      ]
+    },
+    "poll_question": {
+      "window": "one question, options a reader can tap honestly",
+      "note": "The options are the content. A poll whose answer you will not use is engagement bait with buttons.",
+      "reach_for": [
+        "question",
+        "choice",
+        "gap"
+      ]
+    }
+  },
+  "curiosity_types": {
+    "gap": {
+      "what_it_does": "Names something is missing without saying what.",
+      "example": "Nobody tells you this about your first 30 posts",
+      "risk": "The gap must close inside the post. An open loop that never closes is bait."
+    },
+    "contradiction": {
+      "what_it_does": "States something the reader believes is false.",
+      "example": "Your first 30 posts are supposed to flop",
+      "risk": "It has to be true, or the post spends its credibility in the opening."
+    },
+    "cost": {
+      "what_it_does": "Puts a price on the mistake.",
+      "example": "Two years of billing for formatting",
+      "risk": "The number must be the user's own. Never a plausible placeholder."
+    },
+    "confession": {
+      "what_it_does": "Admits something the reader would not admit.",
+      "example": "I billed four hours a week for formatting",
+      "risk": "A confession without a lesson is a diary entry, not a post."
+    },
+    "number": {
+      "what_it_does": "Puts a specific figure where a vague one would go.",
+      "example": "5 hours became 20 minutes",
+      "risk": "The number has to be real. An invented round number is the most common fabrication in this pack."
+    },
+    "question": {
+      "what_it_does": "Asks something the reader wants answered about themselves.",
+      "example": "Why does your retention die at minute two?",
+      "risk": "The post must answer it, not ask three more questions."
+    },
+    "negative_command": {
+      "what_it_does": "Tells the reader to stop doing the thing they are doing.",
+      "example": "Stop opening with announcing instead of posting",
+      "risk": "Only works when the stopped thing is common and the replacement follows immediately."
+    },
+    "demonstration": {
+      "what_it_does": "Shows the result before explaining it.",
+      "example": "This reply took ten seconds and outsold my posts",
+      "risk": "The demonstration must be real and repeatable by the reader, not staged."
+    }
+  },
+  "checks": [
+    "Title, visual text and opening line written separately, as one promise.",
+    "No greeting, no profile intro, no 'in this post we will'.",
+    "The promise is delivered inside the post, early enough to feel paid.",
+    "A stranger in the niche could not publish this title unchanged."
+  ]
+}

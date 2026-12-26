@@ -1,0 +1,39 @@
+{
+  "$comment": "Where the searchable words go on Threads. Search here means a reader typing words into Threads, plus the one topic tag a post can carry. No weights are claimed; nobody outside the platform knows them.",
+  "version": "1.0.0",
+  "principle": "Write the words the reader would type, in the places a reader reads: the first line, the topic tag, the bio, and the pinned post.",
+  "placements": [
+    {
+      "place": "first_line",
+      "rule": "The search phrase appears as plain language in the first line, as a sentence a person would say.",
+      "why": "It is read first, by readers and by search."
+    },
+    {
+      "place": "topic_tag",
+      "rule": "Exactly one topic tag, naming the topic in the reader's words, not your brand's words.",
+      "why": "The tag files the post where topic browsers and search can find it."
+    },
+    {
+      "place": "bio_and_pinned",
+      "rule": "Bio and pinned post use the same vocabulary as the posts, so a profile visit confirms the topic.",
+      "why": "A reader arriving from search checks whether this profile is about their problem."
+    },
+    {
+      "place": "replies",
+      "rule": "Replies use the same plain words; a good reply is a searchable post too.",
+      "why": "Replies stay on the profile and in the conversation where they were left."
+    }
+  ],
+  "keyword_rules": [
+    "Take keywords from audience.md: the reader's words, not industry words.",
+    "One primary phrase per post, matching the one idea of the post.",
+    "If the phrase cannot be said out loud naturally, it is the wrong phrase.",
+    "Never list keywords the post does not answer. That is bait in text form."
+  ],
+  "checks": [
+    "Primary phrase present in the first line as plain language, not only in the topic tag.",
+    "Exactly one topic tag, in the reader's words.",
+    "Post still reads as sentences a person would write.",
+    "Bio and pinned post use the same vocabulary as the posts."
+  ]
+}

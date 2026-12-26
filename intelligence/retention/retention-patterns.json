@@ -1,0 +1,80 @@
+{
+  "$comment": "Conversation-depth devices, and what kills each one. Retention on Threads is replies, replies to replies, and threads people finish. Everything here is a check you can run on the draft before publishing, not a prediction of those numbers.",
+  "version": "1.0.0",
+  "principle": "People leave a conversation at the first reply that adds nothing, and leave a thread at the first post that repeats the previous one. Depth is earned one honest step at a time.",
+  "devices": {
+    "promise_confirmation": {
+      "what_it_is": "The second line restates the first line's promise in concrete terms and starts paying it.",
+      "check": "Could a reader who stopped for the first line say, within the opening, 'yes, this is that post'?",
+      "kills_it": [
+        "profile intro first",
+        "background before the topic",
+        "a different topic than the title"
+      ]
+    },
+    "open_loop": {
+      "what_it_is": "Something is named early in the thread and resolved in a later post, link by link.",
+      "check": "Point at the sentence where each loop closes. If you cannot, the post is baiting.",
+      "kills_it": [
+        "resolving everything in the opening",
+        "never resolving it",
+        "opening loops faster than closing them"
+      ]
+    },
+    "section_escalation": {
+      "what_it_is": "Each post in the chain raises the stakes or the specificity, so later posts are worth more than early ones.",
+      "check": "Read the chain in order. Would a reader stop after post two? Then post three is the problem.",
+      "kills_it": [
+        "the best material first, then filler",
+        "sections that repeat one point",
+        "a summary section"
+      ]
+    },
+    "pattern_interrupt": {
+      "what_it_is": "Something changes: a number, a screenshot described, a confession, a question back to the reader.",
+      "check": "Count the changes with tools/beats.py. A long static stretch is where the scroll away starts.",
+      "kills_it": [
+        "interrupting so often it reads as nervous",
+        "one change at the start, then a lecture"
+      ]
+    },
+    "information_density": {
+      "what_it_is": "Every post in the chain carries something the previous post did not.",
+      "check": "Delete a post on paper. If nothing is lost, delete it from the chain.",
+      "kills_it": [
+        "restating the title",
+        "setup before the point",
+        "two sections saying one thing more politely"
+      ]
+    },
+    "concrete_turn": {
+      "what_it_is": "The moment the general becomes specific: a clause number, a price, a screen, a name.",
+      "check": "Is there a moment where the abstract drops away?",
+      "kills_it": [
+        "the turn living only in the caption",
+        "a turn with nothing after it"
+      ]
+    },
+    "payoff": {
+      "what_it_is": "The thing the first line promised, delivered in the form promised, before the ask.",
+      "check": "Does the post deliver the first line promise visibly, before the ask?",
+      "kills_it": [
+        "a teaser ending",
+        "a recap instead of a payoff",
+        "saving the answer for a part two"
+      ]
+    },
+    "bridge": {
+      "what_it_is": "The ending hands the reader to one specific next post, or leaves one honest question open.",
+      "check": "Is the next step named with a reason, not 'follow for more'?",
+      "kills_it": [
+        "a goodbye",
+        "three competing pinned comments",
+        "asking for a follow over the bridge"
+      ]
+    }
+  },
+  "beat_rules": {
+    "note": "tools/beats.py flags long unbroken stretches in a script. The threshold is a writing rule from this pack, not a platform rule."
+  }
+}

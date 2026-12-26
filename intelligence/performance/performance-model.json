@@ -1,0 +1,50 @@
+{
+  "$comment": "What each metric actually means, as a reading aid for the user's own numbers. It assigns no platform weights and predicts nothing.",
+  "version": "1.0.0",
+  "principle": "Compare your rows to each other. A lever is only 'weak' against your own other levers, on your own posts, with enough rows to say so. Every figure is only ever the one you copied from your own analytics.",
+  "levers": {
+    "views": {
+      "signal": "views, as shown in your analytics",
+      "means": "How many people saw the post. Context for every rate, not a goal by itself.",
+      "next_lever_if_weak": "First-line clarity and one relevant topic tag, before anything else."
+    },
+    "likes": {
+      "signal": "likes per view",
+      "means": "The first line earned a nod. Cheap agreement, useful as a stop signal.",
+      "next_lever_if_weak": "Weakest hook component first: promise, specificity, or curiosity."
+    },
+    "replies": {
+      "signal": "replies per view",
+      "means": "The post gave readers something to say. This is the conversation lever.",
+      "next_lever_if_weak": "A point of view worth arguing with, and one answerable question."
+    },
+    "reposts": {
+      "signal": "reposts and quotes per view",
+      "means": "A reader put your words on their profile. Identity, not just agreement.",
+      "next_lever_if_weak": "Name the person it is for, inside the post, in words they would reuse."
+    },
+    "clicks": {
+      "signal": "link clicks per view, where shown",
+      "means": "The path was clear enough to follow.",
+      "next_lever_if_weak": "One link, named plainly, where the promise continues."
+    },
+    "followers": {
+      "signal": "new followers per view, where shown",
+      "means": "The reader bought the series and the replies, not the single post.",
+      "next_lever_if_weak": "A named series and a profile that keeps the promise a stranger just saw."
+    }
+  },
+  "sample_rules": [
+    "Under five rows, describe; do not conclude.",
+    "A format needs at least three rows before it can 'win' against another format.",
+    "Correlation between hook score and share rate on your rows is a hint about your hooks, not a law.",
+    "One outlier post is a story, not a strategy. Check what it shares with the next best.",
+    "Never compare your rates to a benchmark from a blog. Audience mix makes such comparisons meaningless, and no published benchmark exists for your niche."
+  ],
+  "reading_order": [
+    "weakest lever",
+    "format medians",
+    "hook score correlation",
+    "the one next piece this suggests"
+  ]
+}
